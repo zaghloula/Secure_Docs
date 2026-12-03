@@ -1,0 +1,30 @@
+body {
+    background: linear-gradient(to bottom, #e0f7fa, #ffffff);
+    margin-top: 20px;
+}
+
+nav {
+    background: linear-gradient(to right, #2563eb, #1e40af);
+}
+
+footer {
+    background: linear-gradient(to right, #1f2937, #111827);
+}
+
+table {
+    background: #ffffff;
+    border-radius: 0.5rem;
+    overflow: hidden;
+}
+
+tr:hover {
+    background: #f1f5f9;
+}
+
+button, a.bg-blue-600, a.bg-green-500, a.bg-red-500 {
+    transition: transform 0.2s ease-in-out;
+}
+
+button:hover, a.bg-blue-600:hover, a.bg-green-500:hover, a.bg-red-500:hover {
+    transform: scale(1.05);
+}
