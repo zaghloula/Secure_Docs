@@ -3,6 +3,13 @@
 **SecureDocs** is a secure document management web platform built using **Python**, **Flask**, **HTML**, **CSS**, and **JavaScript**.  
 It runs locally on a **XAMPP** environment with a **MySQL** database named `securedocs`.
 
+<p>
+  <img src="screenshots/1-login.png" width="49%">
+  <img src="screenshots/3-dashboard.png" width="49%">
+  <img src="screenshots/4-documents.png" width="49%">
+  <img src="screenshots/7-admin.png" width="49%">
+</p>
+
 ---
 
 ## 🛡️ Security Features
